@@ -1,0 +1,41 @@
+id,date,category,description,amount,payment_method
+SAMPLE001,2026-11-26,Food,Sample lunch expense,50.00,UPI
+SAMPLE002,2026-11-25,Transport,Sample bus fare,10.00,Cash
+SAMPLE003,2026-11-14,Other,Miscellaneous expense,276.69,Debit Card
+SAMPLE004,2026-09-06,Food,Breakfast,1768.39,UPI
+SAMPLE005,2026-09-04,Education,Notebook,1501.27,Cash
+SAMPLE006,2026-11-19,Food,Groceries,1586.23,Debit Card
+SAMPLE007,2026-11-23,Other,Miscellaneous expense,806.94,Cash
+SAMPLE008,2026-09-21,Shopping,Mobile accessory,547.12,Cash
+SAMPLE009,2026-09-03,Transport,Fuel,1187.27,UPI
+SAMPLE010,2026-09-17,Transport,Auto ride,584.62,Cash
+SAMPLE011,2026-09-22,Bills,Mobile recharge,149.65,Cash
+SAMPLE012,2026-10-06,Transport,Auto ride,711.06,Cash
+SAMPLE013,2026-11-26,Shopping,Clothing,1670.50,Cash
+SAMPLE014,2026-09-27,Entertainment,Music subscription,730.43,Cash
+SAMPLE015,2026-09-15,Shopping,Mobile accessory,503.85,Cash
+SAMPLE016,2026-10-18,Health,Medicine,1736.24,Cash
+SAMPLE017,2026-11-09,Shopping,Mobile accessory,204.36,Cash
+SAMPLE018,2026-09-28,Other,Household item,1235.69,Cash
+SAMPLE019,2026-09-30,Shopping,Mobile accessory,1390.90,UPI
+SAMPLE020,2026-09-05,Entertainment,Movie ticket,725.86,Cash
+SAMPLE021,2026-11-26,Bills,Electricity share,564.86,Cash
+SAMPLE022,2026-10-31,Education,Stationery,1792.61,Debit Card
+SAMPLE023,2026-09-05,Transport,Bus fare,1781.01,Cash
+SAMPLE024,2026-10-01,Bills,Mobile recharge,1396.52,UPI
+SAMPLE025,2026-10-20,Entertainment,Movie ticket,156.85,Cash
+SAMPLE026,2026-09-13,Shopping,Clothing,1092.28,UPI
+SAMPLE027,2026-09-08,Other,Household item,1727.46,UPI
+SAMPLE028,2026-09-14,Education,Stationery,349.52,Cash
+SAMPLE029,2026-10-18,Shopping,Mobile accessory,467.86,Cash
+SAMPLE030,2026-11-06,Shopping,Mobile accessory,1711.49,UPI
+SAMPLE031,2026-09-10,Transport,Fuel,109.14,Cash
+SAMPLE032,2026-11-22,Bills,Mobile recharge,1338.20,UPI
+SAMPLE033,2026-10-25,Entertainment,Music subscription,896.52,Debit Card
+SAMPLE034,2026-11-04,Transport,Metro ticket,430.40,Debit Card
+SAMPLE035,2026-09-04,Transport,Auto ride,402.01,Cash
+SAMPLE036,2026-11-24,Transport,Auto ride,755.28,Cash
+SAMPLE037,2026-11-19,Food,Groceries,525.48,Debit Card
+SAMPLE038,2026-09-14,Education,Notebook,667.81,UPI
+SAMPLE039,2026-10-15,Education,Notebook,1664.37,UPI
+SAMPLE040,2026-10-12,Bills,Mobile recharge,62.74,Debit Card
